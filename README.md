@@ -291,11 +291,11 @@ Before starting the published app in Production:
 
 ---
 
-## Screenshots (Placeholders)
+## Screenshots
 
-Add screenshots of your local or deployed environment to `docs/screenshots/` and link them here:
+The following screenshots demonstrate the DevFlow application, test execution, and successful GitHub Actions CI pipeline.
 
-- `![DevFlow Overview Dashboard](docs/screenshots/overview-dashboard.png)` — KPI cards, status donut chart, and priority distribution.
-- `![DevFlow All Tasks & Filtering](docs/screenshots/all-tasks.png)` — Search, filters, and inline status updates.
-- `![xUnit Test Execution](docs/screenshots/test-results.png)` — Output of `dotnet test DevFlow.sln` showing 21/21 passing tests.
-- `![GitHub Actions CI Run](docs/screenshots/github-actions-ci.png)` — Green CI workflow run with uploaded artifacts.
+- ![DevFlow Overview Dashboard](docs/screenshots/overview-dashboard.png) — KPI cards, status donut chart, and priority distribution.
+- ![DevFlow All Tasks & Filtering](docs/screenshots/all-tasks.png) — Search, filters, and inline status updates.
+- ![xUnit Test Execution](docs/screenshots/test-results.png) — Output of `dotnet test DevFlow.sln` showing 21/21 passing tests.
+- ![GitHub Actions CI Run](docs/screenshots/github-actions-ci.png) — Green CI workflow run with uploaded artifacts.
